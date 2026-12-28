@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "QR Atelier",
+  "description": "Transformez la page ouverte en un QR code entièrement à votre image : formes, couleurs, logo, cadre.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "111",
+  "action": {
+    "default_title": "Créer un QR code de cette page",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
+  },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png", "512": "icons/512.png" },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "commands": {
+    "_execute_action": { "suggested_key": { "default": "Alt+Shift+Q" } }
+  }
+}

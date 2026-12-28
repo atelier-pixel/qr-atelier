@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>QR Atelier</title>
+  <link rel="icon" href="icons/32.png">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <section class="stage" aria-label="Aperçu">
+      <header class="page">
+        <span class="page-icon" id="pageIcon"></span>
+        <span class="page-title" id="pageTitle">QR Atelier</span>
+        <div class="tools">
+          <button class="icon" id="undo" title="Annuler (⌘Z)" aria-label="Annuler"></button>
+          <button class="icon" id="redo" title="Rétablir (⇧⌘Z)" aria-label="Rétablir"></button>
+          <button class="icon" id="dice" title="Style au hasard" aria-label="Style au hasard"></button>
+          <button class="icon" id="expand" title="Ouvrir en grand" aria-label="Ouvrir en grand"></button>
+        </div>
+      </header>
+
+      <div class="preview" id="preview" role="img" aria-label="Aperçu du QR code"></div>
+
+      <p class="status" id="status" role="status"><i></i><span></span></p>
+
+      <div class="link">
+        <input id="link" type="text" spellcheck="false" autocomplete="off" aria-label="Contenu du QR code" placeholder="https://">
+        <button id="resetLink" class="icon" title="Revenir à la page ouverte" aria-label="Revenir à la page ouverte" hidden></button>
+      </div>
+
+      <div class="export">
+        <div class="export-opts">
+          <div class="seg" id="format" role="group" aria-label="Format"></div>
+          <select id="size" aria-label="Taille en pixels">
+            <option value="512">512 px</option>
+            <option value="1024">1024 px</option>
+            <option value="2048">2048 px</option>
+            <option value="4096">4096 px</option>
+          </select>
+        </div>
+        <div class="export-go">
+          <button id="download" class="primary">Télécharger</button>
+          <button id="copy" class="secondary">Copier</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Réglages">
+      <div class="bar">
+        <nav class="tabs" id="tabs" role="tablist"></nav>
+      </div>
+      <div class="panels" id="panels"></div>
+    </section>
+  </main>
+  <script src="vendor/jsQR.js"></script>
+  <script type="module" src="src/popup.js"></script>
+</body>
+</html>

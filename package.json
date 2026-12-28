@@ -1,0 +1,13 @@
+{
+  "name": "qr-atelier",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "test": "node --test" },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "jsqr": "1.4.0",
+    "qrcode-generator": "2.0.4"
+  }
+}
